@@ -57,7 +57,7 @@ jobs:
       # Linux multi-arch (amd64 + arm64) e cache via GHA registry.
       - name: Extract metadata
         id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ${{ steps.meta-input.outputs.image }}
           tags: |
